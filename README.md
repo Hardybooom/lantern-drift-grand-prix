@@ -1,5 +1,9 @@
 # Lantern Drift Grand Prix 🏮🏎️
 
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Hardybooom/lantern-drift-grand-prix/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Hardybooom/lantern-drift-grand-prix/reward.svg)
+
 An original top-down **kart racer** set at a night-market festival. Eight karts
 line up on the starting grid and race **3 laps** around a lantern-lit circuit
 past market stalls and trees. Pick up **item lanterns**, grab gold coins,
